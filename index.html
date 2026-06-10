@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Crypto Market Intelligence Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <h1 class="app-title">🔮 AI Crypto Market Intelligence</h1>
+            </div>
+            <div class="header-right">
+                <div class="mode-switcher">
+                    <label class="mode-label">Analysis Mode:</label>
+                    <button id="modeStandard" class="mode-btn active" data-mode="standard">Standard</button>
+                    <button id="modeScalping" class="mode-btn" data-mode="scalping">Scalping</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard">
+            <!-- Market Overview -->
+            <div class="market-overview">
+                <div class="overview-card">
+                    <h3>Bitcoin</h3>
+                    <p class="price" id="btcPrice">$0.00</p>
+                    <p class="change" id="btcChange">0.00%</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Ethereum</h3>
+                    <p class="price" id="ethPrice">$0.00</p>
+                    <p class="change" id="ethChange">0.00%</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Bitcoin Dominance</h3>
+                    <p class="price" id="btcDominance">0.00%</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Market Sentiment</h3>
+                    <p class="price" id="marketSentiment">Neutral</p>
+                </div>
+            </div>
+
+            <!-- Coin Selector & Chart -->
+            <div class="chart-section">
+                <div class="coin-selector">
+                    <label for="coinSelect">Select Cryptocurrency:</label>
+                    <select id="coinSelect" class="select-input">
+                        <option value="bitcoin">Bitcoin (BTC)</option>
+                        <option value="ethereum">Ethereum (ETH)</option>
+                        <option value="solana">Solana (SOL)</option>
+                        <option value="binancecoin">BNB</option>
+                        <option value="ripple">XRP</option>
+                        <option value="cardano">Cardano (ADA)</option>
+                        <option value="dogecoin">Dogecoin (DOGE)</option>
+                    </select>
+                    <button id="analyzeBtn" class="analyze-btn">🔍 ANALYZE</button>
+                </div>
+
+                <!-- TradingView Chart -->
+                <div class="chart-container">
+                    <div id="tradingview_chart" class="tradingview-chart"></div>
+                </div>
+            </div>
+
+            <!-- Analysis Results -->
+            <div class="analysis-results">
+                <!-- Current Signal Section -->
+                <div class="signal-section">
+                    <h2 class="section-title">📊 Current Signal (Immediate Execution)</h2>
+                    <div id="currentSignal" class="signal-card">
+                        <div class="signal-placeholder">
+                            <p>Click "ANALYZE" to generate trading signals</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future Zone Forecast Section -->
+                <div class="forecast-section">
+                    <h2 class="section-title">🎯 Future Zone Forecast (High-Probability Areas)</h2>
+                    <div id="futureForecast" class="forecast-card">
+                        <div class="forecast-placeholder">
+                            <p>Click "ANALYZE" to forecast future entry zones</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indicator Breakdown -->
+                <div class="indicator-section">
+                    <h2 class="section-title">📈 Indicator Breakdown</h2>
+                    <div id="indicatorBreakdown" class="indicator-grid">
+                        <div class="indicator-placeholder">
+                            <p>Click "ANALYZE" to see indicator scores</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Market Summary -->
+                <div class="summary-section">
+                    <h2 class="section-title">💡 Market Summary</h2>
+                    <div id="marketSummary" class="summary-card">
+                        <div class="summary-placeholder">
+                            <p>Click "ANALYZE" to get market analysis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Data -->
+            <div class="market-data">
+                <div class="trending-coins">
+                    <h3>🔥 Trending Coins</h3>
+                    <div id="trendingCoins" class="coins-list">
+                        <p>Loading...</p>
+                    </div>
+                </div>
+
+                <div class="top-gainers-losers">
+                    <div class="gainers">
+                        <h3>📈 Top Gainers</h3>
+                        <div id="topGainers" class="coins-list">
+                            <p>Loading...</p>
+                        </div>
+                    </div>
+                    <div class="losers">
+                        <h3>📉 Top Losers</h3>
+                        <div id="topLosers" class="coins-list">
+                            <p>Loading...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>AI Crypto Market Intelligence Platform | Data provided by CoinGecko | TradingView Charts</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.tradingview.com/v2/tradingview-widget.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
